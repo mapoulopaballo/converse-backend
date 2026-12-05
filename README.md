@@ -8,7 +8,7 @@ A Spring Boot Rest and WebSocket backend for a voice-enabled task scheduling app
 
 The backend communicates with the Android frontend through REST HTTP endpoints and WebSocket:
 
-### 1. User Authentication (HTPP REST)
+### 1. User Authentication (HTTP REST)
 * Users register or log in from dedicated onboarding and login screens on the Android client.
 * Credentials are transmitted over HTTP to the Spring Boot authentication endpoints for verification and session handling.
 
@@ -28,13 +28,13 @@ The backend communicates with the Android frontend through REST HTTP endpoints a
 
 ## Tech Stack
 
-| Layer | Technology |
-| :--- | :--- |
-| **Language** | Java |
-| **Framework** | Spring Boot (Spring Web, Spring WebSocket, Spring Data JPA) |
-| **AI Inference** | Ollama (Local LLM integration) | 
-| **Database** | MySQL | 
-| **Build Tools** | Maven |
+| Layer            | Technology                                                  |
+|:-----------------|:------------------------------------------------------------|
+| **Language**     | Java                                                        |
+| **Framework**    | Spring Boot (Spring Web, Spring WebSocket, Spring Data JPA) |
+| **AI Inference** | Ollama (Local LLM integration)                              | 
+| **Database**     | MySQL                                                       | 
+| **Build Tools**  | Maven                                                       |
 
 
 ---
@@ -44,7 +44,7 @@ The backend communicates with the Android frontend through REST HTTP endpoints a
 1. **Prerequisites:** Java 17+, Maven, MySQL Server, and a running [Ollama](https://ollama.com/) instance.
 2. **Database:** Create a MySQL database named 'weekly_planner_db'.
 3. **Environment Variables:** Configure the required database password environment variable before starting the server:
-   '''bash
+   ```bash
    export DB_PASSWORD=your_mysql_password
 
 
