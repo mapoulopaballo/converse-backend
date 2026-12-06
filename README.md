@@ -45,7 +45,7 @@ The backend communicates with the Android frontend through REST HTTP endpoints a
 2. **Database:** Create a MySQL database named 'weekly_planner_db'.
 3. **Environment Variables:** Configure the required database password environment variable before starting the server:
    ```bash
-   export DB_PASSWORD=your_mysql_password
+   export DB_PASSWORD=your_mysql_paballo
 
 
 
